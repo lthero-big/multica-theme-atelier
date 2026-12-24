@@ -21,7 +21,10 @@
   --app-shell: #efeeea;
   --surface: #ffffff;
   --surface-foreground: #1b1b1f;
+  --card-foreground: var(--surface-foreground);
   --surface-raised: #ffffff;
+  --popover: #ffffff;
+  --popover-foreground: #1b1b1f;
   --surface-hover: #f4f3ef;
   --surface-selected: #e9e7e1;
   --surface-selected-foreground: #1b1b1f;
@@ -193,7 +196,10 @@
   --app-shell: #0e0e10;
   --surface: #1c1c1f;
   --surface-foreground: #f4f4f1;
+  --card-foreground: var(--surface-foreground);
   --surface-raised: #242428;
+  --popover: #1f1f23;
+  --popover-foreground: #f4f4f1;
   --surface-hover: #26262a;
   --surface-selected: #2e2e33;
   --surface-selected-foreground: #f4f4f1;
@@ -465,6 +471,70 @@ html:not([data-theme-option-board-tint]) [data-mc="board-column"] {
   --rail-item-hover-background: #26262b;
   --rail-item-active-background: #313137;
   --rail-item-active-color: #f4f4f1;
+  /* Complete dark palette inside the ink frame: anything the app
+     paints here (settings nav, search field, menus) must not fall
+     back to light-mode values on the ink background. */
+  --sidebar: #131316;
+  --accent: #26262a;
+  --accent-foreground: #f4f4f1;
+  --brand: #8aa8ff;
+  --brand-foreground: #10131f;
+  --chart-1: #8aa8ff;
+  --chart-2: #7d94b8;
+  --chart-3: #6d7a89;
+  --chart-4: #4c4c54;
+  --chart-5: #333338;
+  --code-background: color-mix(in srgb, var(--foreground) 5%, transparent);
+  --code-block-background: #17171a;
+  --code-border-color: color-mix(in srgb, var(--foreground) 7%, transparent);
+  --code-function: #b7a6e8;
+  --code-keyword: #8aa8ff;
+  --code-number: #e8a06a;
+  --code-string: #9ccc7a;
+  --code-type: #7cc7d9;
+  --destructive: #f08a80;
+  --display-chip-pressed-background: #333338;
+  --display-chip-pressed-color: #f4f4f1;
+  --find-match: #8a6d1a;
+  --find-match-active: #e3b341;
+  --find-match-foreground: #f4f4f1;
+  --floating-border-color: rgb(255 255 255 / 10%);
+  --floating-shadow: 0 20px 48px rgb(0 0 0 / 0.5), 0 4px 12px rgb(0 0 0 / 0.32);
+  --highlight-background: color-mix(in srgb, #facc15 26%, transparent);
+  --info: #8aa8ff;
+  --input: rgb(255 255 255 / 14%);
+  --menu-shadow: 0 10px 28px rgb(0 0 0 / 0.36), 0 2px 8px rgb(0 0 0 / 0.22);
+  --pr-closed: #f08a80;
+  --pr-merged: #b7a6e8;
+  --pr-open: #9ccc7a;
+  --primary: #f4f4f1;
+  --primary-foreground: #141416;
+  --priority-high: #e8a06a;
+  --ring: #6d6d77;
+  --scrollbar-thumb: rgb(255 255 255 / 10%);
+  --scrollbar-thumb-hover: rgb(255 255 255 / 20%);
+  --secondary: #26262a;
+  --secondary-foreground: #f4f4f1;
+  --sidebar-border: rgb(255 255 255 / 8%);
+  --sidebar-foreground: #f4f4f1;
+  --sidebar-primary: #f4f4f1;
+  --sidebar-primary-foreground: #141416;
+  --sidebar-ring: #6d6d77;
+  --status-in-progress: #e8a06a;
+  --status-in-review: #9ccc7a;
+  --success: #9ccc7a;
+  --surface-border: rgb(255 255 255 / 9%);
+  --surface-foreground: #f4f4f1;
+  --card-foreground: var(--surface-foreground);
+  --surface-selected-foreground: #f4f4f1;
+  --surface-shadow: 0 1px 2px rgb(0 0 0 / 0.24), 0 4px 16px rgb(0 0 0 / 0.2);
+  --table-header-background: color-mix(in srgb, var(--muted) 55%, transparent);
+  --tooltip: #2e2e33;
+  --tooltip-shadow: 0 0 0 1px rgb(255 255 255 / 10%), 0 8px 24px rgb(0 0 0 / 0.44);
+  --warning: #e3b341;
+
+  --popover: #1f1f23;
+  --popover-foreground: #f4f4f1;
 }
 .theme-light[data-theme-option-ink-frame="on"] [data-mc="sidebar"] {
   background: #17171a;
@@ -483,7 +553,95 @@ html:not([data-theme-option-board-tint]) [data-mc="board-column"] {
   --nav-item-hover-color: #f4f4f1;
   --nav-item-active-background: rgb(255 255 255 / 12%);
   --nav-item-active-color: #f4f4f1;
+  /* Complete dark palette inside the ink frame: anything the app
+     paints here (settings nav, search field, menus) must not fall
+     back to light-mode values on the ink background. */
+  --background: #17171a;
+  --app-shell: #17171a;
+  --page-canvas: #17171a;
+  --accent: #26262a;
+  --accent-foreground: #f4f4f1;
+  --brand: #8aa8ff;
+  --brand-foreground: #10131f;
+  --chart-1: #8aa8ff;
+  --chart-2: #7d94b8;
+  --chart-3: #6d7a89;
+  --chart-4: #4c4c54;
+  --chart-5: #333338;
+  --code-background: color-mix(in srgb, var(--foreground) 5%, transparent);
+  --code-block-background: #17171a;
+  --code-border-color: color-mix(in srgb, var(--foreground) 7%, transparent);
+  --code-function: #b7a6e8;
+  --code-keyword: #8aa8ff;
+  --code-number: #e8a06a;
+  --code-string: #9ccc7a;
+  --code-type: #7cc7d9;
+  --destructive: #f08a80;
+  --display-chip-pressed-background: #333338;
+  --display-chip-pressed-color: #f4f4f1;
+  --find-match: #8a6d1a;
+  --find-match-active: #e3b341;
+  --find-match-foreground: #f4f4f1;
+  --floating-border-color: rgb(255 255 255 / 10%);
+  --floating-shadow: 0 20px 48px rgb(0 0 0 / 0.5), 0 4px 12px rgb(0 0 0 / 0.32);
+  --highlight-background: color-mix(in srgb, #facc15 26%, transparent);
+  --info: #8aa8ff;
+  --input: rgb(255 255 255 / 14%);
+  --menu-shadow: 0 10px 28px rgb(0 0 0 / 0.36), 0 2px 8px rgb(0 0 0 / 0.22);
+  --muted: #26262a;
+  --pr-closed: #f08a80;
+  --pr-merged: #b7a6e8;
+  --pr-open: #9ccc7a;
+  --priority-high: #e8a06a;
+  --ring: #6d6d77;
+  --scrollbar-thumb: rgb(255 255 255 / 10%);
+  --scrollbar-thumb-hover: rgb(255 255 255 / 20%);
+  --secondary: #26262a;
+  --secondary-foreground: #f4f4f1;
+  --sidebar-accent: #2a2a2f;
+  --sidebar-accent-foreground: #f4f4f1;
+  --sidebar-border: rgb(255 255 255 / 8%);
+  --sidebar-foreground: #f4f4f1;
+  --sidebar-primary: #f4f4f1;
+  --sidebar-primary-foreground: #141416;
+  --sidebar-ring: #6d6d77;
+  --status-in-progress: #e8a06a;
+  --status-in-review: #9ccc7a;
+  --success: #9ccc7a;
+  --surface: #1c1c1f;
+  --surface-border: rgb(255 255 255 / 9%);
+  --surface-foreground: #f4f4f1;
+  --card-foreground: var(--surface-foreground);
+  --surface-raised: #242428;
+  --surface-selected-foreground: #f4f4f1;
+  --surface-shadow: 0 1px 2px rgb(0 0 0 / 0.24), 0 4px 16px rgb(0 0 0 / 0.2);
+  --table-header-background: color-mix(in srgb, var(--muted) 55%, transparent);
+  --tooltip: #2e2e33;
+  --tooltip-shadow: 0 0 0 1px rgb(255 255 255 / 10%), 0 8px 24px rgb(0 0 0 / 0.44);
+  --warning: #e3b341;
+
+  --popover: #1f1f23;
+  --popover-foreground: #f4f4f1;
 }
+
+/* Accent inside the ink frame uses the accent's dark-mode values. */
+.theme-light[data-theme-option-accent="sage"][data-theme-option-ink-frame="on"] [data-mc="app-rail"],
+.theme-light[data-theme-option-accent="sage"][data-theme-option-ink-frame="on"] [data-mc="sidebar"] {
+  --brand: #a3c585;
+  --brand-foreground: #131a0c;
+  --info: #a3c585;
+  --chart-1: #a3c585;
+  --code-keyword: #a3c585;
+}
+.theme-light[data-theme-option-accent="clay"][data-theme-option-ink-frame="on"] [data-mc="app-rail"],
+.theme-light[data-theme-option-accent="clay"][data-theme-option-ink-frame="on"] [data-mc="sidebar"] {
+  --brand: #e8a06a;
+  --brand-foreground: #1f130a;
+  --info: #e8a06a;
+  --chart-1: #e8a06a;
+  --code-keyword: #e8a06a;
+}
+
 
 /* Ink code (toggle, light mode): code blocks invert to ink with the dark
    syntax palette; inline code stays paper-grey. */
